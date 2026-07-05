@@ -1,0 +1,10 @@
+VULNERABLE: https://chat-admin.ninjakiwi.me
+  access-control-allow-origin: https://evil.com
+VULNERABLE: https://data.ninjakiwi.me
+  access-control-allow-origin: https://evil.com
+VULNERABLE: https://fightland-minisite-staging.ninjakiwi.me
+  access-control-allow-origin: https://evil.com
+VULNERABLE: https://haiku.ninjakiwi.me
+  access-control-allow-origin: https://evil.com
+VULNERABLE: https://mynk-dash.ninjakiwi.me
+  access-control-allow-origin: https://evil.com

@@ -1,0 +1,108 @@
+--- Scanning: https://2002-fast-static-api.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://2002-static-api.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://alerts.ninjakiwi.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://analytics.ninjakiwi.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://api.ninjakiwi.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://arcade-static-staging.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://arcade-static.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://assets.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://avatars.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://battles.tv ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://boomer2.ninjakiwi.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://btd6-assets.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://bundles.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://cdn.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://chat-admin.ninjakiwi.me ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://ct.ninjakiwi.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://data.ninjakiwi.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://data.ninjakiwi.me ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://fast-arcade-static.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://fast-static-api.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://fightland-minisite-staging.ninjakiwi.me ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://games.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://guts.ninjakiwi.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://haiku.ninjakiwi.me ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mynk-dash.ninjakiwi.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mynk-dash.ninjakiwi.me ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://mynk.ninjakiwi.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://ninja.kiwi ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://ninjakiwi.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://priority-static-api-staging.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://priority-static-api.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://rancher.ninjakiwi.me ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://replays-static-api-staging.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://replays-static-api.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://static-api-staging.nkstatic.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://static-api.nkstatic.com ---
+flag provided but not defined: -max-time
+
